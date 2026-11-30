@@ -2005,3 +2005,10 @@ html:lang(ko) .hero h1 {
 .profile-stats {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }
+
+/* Homepage: contact cards in the join section */
+.join-section .contact-list {
+  width: 100%;
+  max-width: 400px;
+  flex-shrink: 0;
+}

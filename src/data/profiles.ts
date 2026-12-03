@@ -377,6 +377,18 @@ export const profiles: PlayerProfile[] = [
       averageFor: 406,
       averageAgainst: 404,
     },
+        bio: {
+      en: [
+        "Emanuel's Scrabble story began with a family argument. His mom brought home a deluxe Scrabble board, and when nobody could agree on which words were valid, he bought the first edition of the Official Scrabble Players Dictionary to settle it. Within a few weeks, no one at home could come close to beating him.",
+        "While studying at McGill University, he read that Joel Wapnick had just won the 1999 World Scrabble Championship. He walked down to Wapnick's office to chat about the win, and left with the phone number of Bernard Gottlieb, who ran the Montreal club. A few months later he finally made the call and showed up to his first club night. In one of his first games there he played QUAALUDE, and the rest is history.",
+        "His favourite word? It hasn't been played yet. He hasn't won a Scrabble major yet.",
+      ],
+      ko: [
+        "Emanuel의 스크래블 이야기는 가족 간의 작은 논쟁에서 시작됐어요. 어머니가 스크래블 디럭스 보드를 사 오셨는데, 어떤 단어가 유효한지를 두고 의견이 자꾸 갈리자 그는 공식 사전인 OSPD 초판을 직접 샀어요. 몇 주 만에 집에서는 아무도 그를 따라잡지 못하게 됐죠.",
+        "맥길 대학교에 다니던 시절, 그는 Joel Wapnick이 1999년 세계 스크래블 선수권에서 우승했다는 소식을 읽었어요. Wapnick의 사무실을 찾아가 우승 이야기를 잠깐 나눴고, 몬트리올 클럽을 운영하던 Bernard Gottlieb의 연락처도 얻었어요. 몇 달 뒤 마침내 전화를 걸어 처음으로 클럽에 나갔고, 초반 경기 중 하나에서 QUAALUDE를 놓았어요. 그다음은 말할 것도 없죠.",
+        "가장 좋아하는 단어요? 아직 한 번도 플레이된 적이 없어요. 아직 메이저 대회에서 우승하지 못했거든요.",
+      ],
+    },
     links: [{ label: 'Woogles', url: 'https://woogles.io/profile/the_montrealorian' }],
     photos: [],
     tournaments: [

@@ -546,7 +546,7 @@ export const profiles: PlayerProfile[] = [
         "After moving to Korea in 2007 he mostly retired from Scrabble. In early 2026 he came back to the board, this time studying the Collins dictionary for the first time.",
       ],
       ko: [
-        "Jeremy가 스크래블을 처음 만난 곳은 서점이었어요. 대학교 1학년, 막 듀플리케이트 브리지(카드 게임)에 빠져들던 무렵이었죠. Waldenbooks 서점을 둘러보다가 Edley와 Williams가 쓴 『Everything Scrabble』을 우연히 집어 들었고, 그게 시작이었어요. 얼마 지나지 않아 데이비스에서 Carol Johnson과, 이어서 Louie Muller와 자주 게임을 하게 됐고, 매달 열리는 오클랜드 대회는 물론 당시 서부 지역 곳곳의 대회까지 찾아다니기 시작했어요.",
+        "Jeremy가 스크래블을 처음 만난 곳은 서점이었어요. 대학교 1학년, 막 듀플리케이트 브리지(카드 게임)에 빠져들던 무렵이었죠. 서점을 둘러보다가 Edley와 Williams가 쓴 『Everything Scrabble』을 우연히 집어 들었고, 그게 시작이었어요. 얼마 지나지 않아 데이비스에서 Carol Johnson과, 이어서 Louie Muller와 자주 게임을 하게 됐고, 매달 열리는 오클랜드 대회는 물론 당시 서부 지역 곳곳의 대회까지 찾아다니기 시작했어요.",
         "스물두 살에는 시카고에서 열린 전미 선수권(Nationals)에 처음 나갔어요. 이때 Marlon과 둔 한 판은 스크래블 세계를 다룬 『Word Freak』 서적에도 실렸어요. 같은 해 인턴십 때문에 워싱턴 D.C.로 가게 됐고, 그곳에서는 Bob Linn이 이끌던 체비체이스 클럽에서 게임을 이어 갔어요. Bob, Marlon, Gordon Shapiro와 함께 펜실베이니아 대회까지 차를 몰고 떠났던 여행은 지금도 잊지 못할 추억이래요.",
         "가장 큰 우승은 2002년 캘리포니아 캠벨 대회에서 거둔 16승 3패였어요. 그 대회에서 스스로 꼽는 최고의 한 수가 있어요. 랙에 AILSTUV가 들어왔을 때 V 하나만 내려놓고, 다음에 몇 가지 타일 중 하나만 뽑아도 이길 수 있는 자리를 만들어 뒀어요. 그리고 기다리던 W가 들어오자 LAWSUIT를 완성해 승부를 끝냈죠. 이 단어는 지금도 그가 가장 아끼는 단어예요.",
         "2007년 한국에 온 뒤로는 사실상 스크래블에서 손을 놓고 지냈어요. 그러다 2026년 초, 처음으로 Collins 사전(CSW) 공부를 시작하며 다시 보드 앞에 앉아 공식 대회 복귀를 준비하고 있어요.",
